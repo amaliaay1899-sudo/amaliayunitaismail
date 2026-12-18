@@ -13,7 +13,7 @@ sections:
       # Show a call-to-action button under your biography? (optional)
       button:
         text: Download Résumé
-        url: uploads/resume.pdf
+        url: Amalia_Yunita_Ismail_CV.pdf
     design:
       show_status: false
       spacing:
