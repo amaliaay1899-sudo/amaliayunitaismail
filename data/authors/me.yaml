@@ -2,132 +2,85 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: 吳健雄
-  given: Shiung Wu
-  family: Chien
-  pronunciation: Chien Shiung Wu
-  pronouns: she/her
+  display: Amalia Yunita Ismail
+  given: Amalia
+  family: Ismail
 status:
-  icon: "☕️"
-role: Director of Cloud Infrastructure
+  icon: "🐟"
+role: Aquaculture Researcher | Fish Immunology
 bio: >
-  I am currently Director of Cloud Infrastructure at GenCoin where I am leading
-  teams on edge computing, deep sea data center architecture, and hivemind
-  optimization.
+  I am an aquaculture researcher focusing on probiotics and innate immunity in
+  catfish. My work combines challenge trials in recirculating aquaculture systems
+  (RAS), immunological assays and RT-qPCR to understand how probiotics shape
+  disease resistance. Gold Medal, International Science and Invention Fair (ISIF)
+  2024. I am seeking a PhD position in fish immunology, aquaculture health and
+  host-microbe interactions.
 affiliations:
-  - name: GenCoin
-    url: https://www.example.com/
+  - name: Universitas Gadjah Mada
+    url: https://ugm.ac.id/
 links:
   - icon: at-symbol
-    url: mailto:your-email@example.com
+    url: mailto:amaliaay1899@gmail.com
     label: E-mail Me
-  - icon: brands/x
-    url: https://x.com/GoOwnable
-  - icon: brands/github
-    url: https://github.com/gcushen
   - icon: brands/linkedin
-    url: https://www.linkedin.com/
+    url: https://www.linkedin.com/in/amalia-yunita-ismail-93b11921a
+  - icon: brands/orcid
+    url: https://orcid.org/0009-0002-0888-582X
   - icon: brands/instagram
-    url: https://www.instagram.com/
+    url: https://www.instagram.com/aamaaliaay/
+  - icon: brands/github
+    url: https://github.com/amaliaay1899-sudo
 education:
-  - degree: PhD Artificial Intelligence
-    institution: Stanford University
-    start: 2016-01-01
-    end: 2020-12-31
+  - degree: MSc Fisheries Science (Fast-Track Programme)
+    institution: Universitas Gadjah Mada
+    start: 2025-02-01
+    end: 2026-12-31
     summary: |
-      Thesis on _Why LLMs are awesome_. Supervised by [Prof Joe Smith](https://example.com). Presented papers at 5 IEEE conferences with the contributions being published in 2 Springer journals.
-    button:
-      text: "Read Thesis"
-      url: "https://example.com"
-  - degree: MEng Artificial Intelligence
-    institution: Massachusetts Institute of Technology
-    start: 2016-01-01
-    end: 2020-12-31
-    summary: |
-      GPA: 3.8/4.0
+      GPA: 3.92/4.00
 
-      Courses included:
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - degree: BSc Artificial Intelligence
-    institution: Massachusetts Institute of Technology
-    start: 2016-01-01
-    end: 2020-12-31
+      Thesis: _Effectiveness of Lactococcus-Bacillus probiotics on gene expression and immunity of catfish (Clarias sp.) against Aeromonas hydrophila infection_. Supervised by Indah Istiqomah and Prof. Murwantoko.
+  - degree: BSc Fisheries
+    institution: Universitas Gadjah Mada
+    start: 2021-08-01
+    end: 2025-06-30
     summary: |
-      GPA: 3.4/4.0
+      GPA: 3.67/4.00
 
-      Courses included:
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
+      Thesis: _Effect of Oyster Mushroom Extract and Probiotic Lactococcus formosensis on Non-Specific Immunity of Catfish_.
 experience:
-  - role: Director of Cloud Infrastructure
-    org: GenCoin
-    start: 2021-01-01
+  - role: Product Development Intern (remote)
+    org: Pateron Indonesia
+    start: 2024-09-01
+    end: 2024-11-30
     summary: |
-      Responsibilities include:
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - role: Backend Software Engineer
-    org: X
-    start: 2016-01-01
-    end: 2020-12-31
+      - Assisted in product feature development
+      - Conducted competitor and market analysis
+  - role: Village Coordinator, KKN-PPM UGM
+    org: Universitas Gadjah Mada
+    start: 2024-07-01
+    end: 2024-08-31
     summary: |
-      Responsibilities include:
-      - Migrated infrastructure to a new data center
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-skills:
-  - name: Technical Skills
-    items:
-      - label: Python
-        level: 4
-      - label: RStudio
-        level: 5
-      - label: PyTorch
-        level: 2
-  - name: Hobbies
-    color: "#eeac02"
-    color_border: "#f0bf23"
-    items:
-      - label: Hiking
-        level: 3
-      - label: Cats
-        level: 5
-      - label: Photography
-        level: 4
+      - Led and coordinated 13 team members
+      - Managed communication with village stakeholders
+      - Implemented community development programs
+  - role: Field Operations Intern
+    org: BPTPB UK-BAT Cangkringan & Wonocatur
+    start: 2024-03-01
+    end: 2024-06-30
+    summary: |
+      - Performed daily aquaculture operations and monitoring
+      - Maintained production and water quality records
+      - Ensured compliance with operational SOPs
+  - role: Research Assistant
+    org: Universitas Gadjah Mada
+    start: 2023-07-01
+    end: 2023-11-30
+    summary: |
+      - Conducted fish sampling, water quality analysis, and experimental monitoring
+      - Organized and analyzed research data
+      - Supported scientific publications on aquaculture systems
 languages:
-  - name: English
+  - name: Bahasa Indonesia
     level: 5
-  - name: Chinese
+  - name: English
     level: 4
-  - name: Portuguese
-    level: 1
-awards:
-  - title: Neural Networks and Deep Learning
-    url: https://www.coursera.org/learn/neural-networks-deep-learning
-    date: "2023-11-25"
-    awarder: Coursera
-    icon: brands/coursera
-    summary: |
-      I studied the foundational concept of neural networks and deep learning. By the end, I was familiar with the significant technological trends driving the rise of deep learning; build, train, and apply fully connected deep neural networks; implement efficient (vectorized) neural networks; identify key parameters in a neural network’s architecture; and apply deep learning to your own applications.
-  - title: Blockchain Fundamentals
-    url: https://www.edx.org/professional-certificate/uc-berkeleyx-blockchain-fundamentals
-    date: "2023-07-01"
-    awarder: edX
-    icon: brands/edx
-    summary: |
-      Learned:
-      - Synthesize your own blockchain solutions
-      - Gain an in-depth understanding of the specific mechanics of Bitcoin
-      - Understand Bitcoin’s real-life applications and learn how to attack and destroy Bitcoin, Ethereum, smart contracts and Dapps, and alternatives to Bitcoin’s Proof-of-Work consensus algorithm
-  - title: "Object-Oriented Programming in R"
-    url: https://www.datacamp.com/courses/object-oriented-programming-with-s3-and-r6-in-r
-    certificate_url: https://www.datacamp.com
-    date: "2023-01-21"
-    awarder: datacamp
-    icon: brands/datacamp
-    summary: |
-      Object-oriented programming (OOP) lets you specify relationships between functions and the objects that they can act on, helping you manage complexity in your code. This is an intermediate level course, providing an introduction to OOP, using the S3 and R6 systems. S3 is a great day-to-day R programming tool that simplifies some of the functions that you write. R6 is especially useful for industry-specific analyses, working with web APIs, and building GUIs.
